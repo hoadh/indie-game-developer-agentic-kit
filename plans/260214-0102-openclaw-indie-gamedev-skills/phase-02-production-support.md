@@ -12,8 +12,8 @@
 - **Description:** 16 skills for active development + 2 Lobster workflows. Covers programming, QA, narrative, audio, remaining game design, and build tooling.
 - **Priority:** P1
 - **Effort:** 10h
-- **Implementation status:** pending
-- **Review status:** pending
+- **Implementation status:** DONE
+- **Review status:** DONE
 
 ## Key Insights
 
@@ -252,27 +252,27 @@ steps:
 
 ## Todo
 
-- [ ] Write gamedev-code-review SKILL.md
-- [ ] Write gamedev-ai-behavior SKILL.md
-- [ ] Write gamedev-shader-helper SKILL.md
-- [ ] Write gamedev-test-generator SKILL.md
-- [ ] Write gamedev-bug-triage SKILL.md
-- [ ] Write gamedev-dialogue-writer SKILL.md
-- [ ] Write gamedev-worldbuilder SKILL.md
-- [ ] Write gamedev-audio-designer SKILL.md
-- [ ] Write gamedev-music-brief SKILL.md
-- [ ] Write gamedev-audio-integration SKILL.md
-- [ ] Write gamedev-level-designer SKILL.md
-- [ ] Write gamedev-balance-sim SKILL.md
-- [ ] Write gamedev-ux-architect SKILL.md
-- [ ] Write gamedev-quest-designer SKILL.md
-- [ ] Write gamedev-build-pipeline SKILL.md
-- [ ] Write gamedev-animation-planner SKILL.md
-- [ ] Write concept-to-gdd.lobster workflow
-- [ ] Write bug-triage.lobster workflow
-- [ ] Write CONTRIBUTING.md with template docs
-- [ ] Update README.md with all Phase 1+2 skills
-- [ ] Validate all 16 SKILL.md files parse correctly
+- [x] Write gamedev-code-review SKILL.md
+- [x] Write gamedev-ai-behavior SKILL.md
+- [x] Write gamedev-shader-helper SKILL.md
+- [x] Write gamedev-test-generator SKILL.md
+- [x] Write gamedev-bug-triage SKILL.md
+- [x] Write gamedev-dialogue-writer SKILL.md
+- [x] Write gamedev-worldbuilder SKILL.md
+- [x] Write gamedev-audio-designer SKILL.md
+- [x] Write gamedev-music-brief SKILL.md
+- [x] Write gamedev-audio-integration SKILL.md
+- [x] Write gamedev-level-designer SKILL.md
+- [x] Write gamedev-balance-sim SKILL.md
+- [x] Write gamedev-ux-architect SKILL.md
+- [x] Write gamedev-quest-designer SKILL.md
+- [x] Write gamedev-build-pipeline SKILL.md
+- [x] Write gamedev-animation-planner SKILL.md
+- [x] Write concept-to-gdd.lobster workflow
+- [x] Write bug-triage.lobster workflow
+- [x] Write CONTRIBUTING.md with template docs
+- [x] Update README.md with all Phase 1+2 skills
+- [x] Validate all 16 SKILL.md files parse correctly
 - [ ] Test both Lobster workflows end-to-end
 
 ## Success Criteria

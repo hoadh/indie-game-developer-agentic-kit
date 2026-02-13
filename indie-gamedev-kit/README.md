@@ -2,7 +2,7 @@
 
 Complete AI-powered toolkit for indie game development — 51 skills, 6 workflows, 3 hooks, 5 cron jobs.
 
-![Version](https://img.shields.io/badge/version-0.1.0-blue)
+![Version](https://img.shields.io/badge/version-0.2.0-blue)
 ![Skills](https://img.shields.io/badge/skills-51-green)
 ![License](https://img.shields.io/badge/license-MIT-orange)
 
@@ -23,68 +23,106 @@ claw config set GAMEDEV_PHASE "preproduction"
 
 ---
 
-## Phase 1 Skills (Available Now)
+## Available Skills (23 of 51)
 
-| Skill | Command | Group | Description |
-|-------|---------|-------|-------------|
-| `gamedev-gdd-writer` | `/gdd` | Game Design | Generate comprehensive Game Design Documents with mechanics, progression, scope |
-| `gamedev-story-writer` | `/story` | Narrative | Story arcs, beat sheets, character development, branching narratives |
-| `gamedev-code-architect` | `/gamearch` | Programming | Game architecture — ECS, state machines, event systems, engine-agnostic patterns |
-| `gamedev-sprint-planner` | `/sprint` | Project Mgmt | Break features into tasks, estimate effort, plan milestones, track progress |
-| `gamedev-market-researcher` | `/market` | Business | Competitor analysis, pricing strategy, audience profiling, market sizing |
-| `gamedev-devlog-writer` | `/devlog` | Marketing | Draft engaging devlog posts for Steam, itch.io, Reddit, Twitter |
-| `gamedev-store-optimizer` | `/storepage` | Marketing | Steam/itch.io descriptions, tags, SEO keywords, capsule specs, A/B variants |
+### Game Design (5)
 
-### Coming Soon (44 More Skills)
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-gdd-writer` | `/gdd` | Generate and iterate Game Design Documents |
+| `gamedev-level-designer` | `/leveldesign` | Level layouts, pacing charts, difficulty curves |
+| `gamedev-balance-sim` | `/balance` | Economy balance — currencies, XP curves, drop rates |
+| `gamedev-ux-architect` | `/gameux` | UI/UX wireframes, HUD layouts, user flows |
+| `gamedev-quest-designer` | `/quest` | Quest structures, branching trees, reward tables |
 
-**Game Design (4 more)**
-`gamedev-level-designer` `/leveldesign` | `gamedev-balance-sim` `/balance` | `gamedev-ux-architect` `/gameux` | `gamedev-quest-designer` `/quest`
+### Programming (4)
 
-**Programming (5 more)**
-`gamedev-code-review` `/gamereview` | `gamedev-ai-behavior` `/npcai` | `gamedev-shader-helper` `/shader` | `gamedev-build-pipeline` `/buildpipe` | `gamedev-platform-guide` `/platform`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-code-architect` | `/gamearch` | Game architecture — ECS, state machines, patterns |
+| `gamedev-code-review` | `/gamereview` | Game-specific code review — perf, memory, bugs |
+| `gamedev-ai-behavior` | `/npcai` | NPC AI — behavior trees, FSMs, pathfinding |
+| `gamedev-shader-helper` | `/shader` | Shader code — GLSL, HLSL, visual effects |
 
-**Art & Visual (4)**
-`gamedev-art-director` `/artdir` | `gamedev-asset-pipeline` `/assetpipe` | `gamedev-animation-planner` `/animpln` | `gamedev-vfx-designer` `/vfx`
+### Narrative (3)
 
-**Audio & Sound (3)**
-`gamedev-audio-designer` `/audiodesign` | `gamedev-music-brief` `/musicbrief` | `gamedev-audio-integration` `/audioint`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-story-writer` | `/story` | Story arcs, beat sheets, character development |
+| `gamedev-dialogue-writer` | `/dialogue` | Branching dialogue, NPC barks, Ink/Yarn output |
+| `gamedev-worldbuilder` | `/worldbuild` | Lore, factions, geography, codex entries |
 
-**Narrative (3 more)**
-`gamedev-dialogue-writer` `/dialogue` | `gamedev-worldbuilder` `/worldbuild` | `gamedev-loc-prep` `/locprep`
+### QA & Testing (2)
 
-**QA & Testing (4)**
-`gamedev-test-generator` `/testgen` | `gamedev-bug-triage` `/bugtriage` | `gamedev-playtest-guide` `/playtest` | `gamedev-perf-checker` `/perfcheck`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-test-generator` | `/testgen` | Test cases from feature descriptions |
+| `gamedev-bug-triage` | `/bugtriage` | Bug classification, severity, fix suggestions |
 
-**Marketing (5 more)**
-`gamedev-trailer-script` `/trailer` | `gamedev-social-manager` `/social` | `gamedev-press-kit` `/presskit` | `gamedev-community-mod` `/community` | `gamedev-ad-writer` `/adcopy`
+### Audio & Sound (3)
 
-**Business (4 more)**
-`gamedev-monetization` `/monetize` | `gamedev-business-plan` `/bizplan` | `gamedev-legal-templates` `/legal` | `gamedev-pitch-writer` `/pitch`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-audio-designer` | `/audiodesign` | SFX lists, layering specs, adaptive audio |
+| `gamedev-music-brief` | `/musicbrief` | Composer briefs — mood, tempo, instrumentation |
+| `gamedev-audio-integration` | `/audioint` | Audio middleware setup — FMOD, Wwise |
 
-**Project Mgmt (3 more)**
-`gamedev-progress-reporter` `/progress` | `gamedev-release-manager` `/release` | `gamedev-meeting-notes` `/standup`
+### Art & Visual (1)
 
-**Analytics & Live Ops (4)**
-`gamedev-analytics-setup` `/analytics` | `gamedev-retention-analyzer` `/retention` | `gamedev-ab-tester` `/abtest` | `gamedev-liveops-planner` `/liveops`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-animation-planner` | `/animpln` | Animation state machines, blend trees, timing |
 
-**Infrastructure (3)**
-`gamedev-backend-architect` `/backend` | `gamedev-cloud-guide` `/cloudsetup` | `gamedev-security-audit` `/secaudit`
+### Build & Infrastructure (1)
 
-**Localization & Accessibility (2)**
-`gamedev-loc-manager` `/localize` | `gamedev-accessibility` `/a11y`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-build-pipeline` | `/buildpipe` | CI/CD for game builds, GitHub Actions |
+
+### Marketing (2)
+
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-devlog-writer` | `/devlog` | Draft devlog posts for Steam, itch.io, Reddit |
+| `gamedev-store-optimizer` | `/storepage` | Store page optimization — descriptions, tags, SEO |
+
+### Business (1)
+
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-market-researcher` | `/market` | Competitor analysis, pricing, market sizing |
+
+### Project Management (1)
+
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-sprint-planner` | `/sprint` | Sprint planning, task breakdown, milestones |
+
+### Coming Soon (28 More Skills)
+
+**Programming:** `gamedev-platform-guide` `/platform`
+**Art & Visual:** `gamedev-art-director` `/artdir` | `gamedev-asset-pipeline` `/assetpipe` | `gamedev-vfx-designer` `/vfx`
+**Narrative:** `gamedev-loc-prep` `/locprep`
+**QA:** `gamedev-playtest-guide` `/playtest` | `gamedev-perf-checker` `/perfcheck`
+**Marketing:** `gamedev-trailer-script` `/trailer` | `gamedev-social-manager` `/social` | `gamedev-press-kit` `/presskit` | `gamedev-community-mod` `/community` | `gamedev-ad-writer` `/adcopy`
+**Business:** `gamedev-monetization` `/monetize` | `gamedev-business-plan` `/bizplan` | `gamedev-legal-templates` `/legal` | `gamedev-pitch-writer` `/pitch`
+**Project Mgmt:** `gamedev-progress-reporter` `/progress` | `gamedev-release-manager` `/release` | `gamedev-meeting-notes` `/standup`
+**Analytics:** `gamedev-analytics-setup` `/analytics` | `gamedev-retention-analyzer` `/retention` | `gamedev-ab-tester` `/abtest` | `gamedev-liveops-planner` `/liveops`
+**Infrastructure:** `gamedev-backend-architect` `/backend` | `gamedev-cloud-guide` `/cloudsetup` | `gamedev-security-audit` `/secaudit`
+**Localization:** `gamedev-loc-manager` `/localize` | `gamedev-accessibility` `/a11y`
 
 ---
 
-## Workflows (Coming Soon)
+## Workflows
 
-| Workflow | Trigger | Description |
-|----------|---------|-------------|
-| Concept to GDD | `/workflow gdd` | Transform rough idea into complete GDD with market validation |
-| Launch Checklist | `/workflow launch` | Pre-launch validation across store, marketing, QA, legal |
-| Devlog Publishing | `/workflow devlog` | Draft, review, format, cross-post devlogs to multiple platforms |
-| Release Pipeline | `/workflow release` | Version bump, changelog, build, test, deploy, announce |
-| Market Analysis | `/workflow marketanalysis` | Deep competitor research, pricing, audience, positioning |
-| Bug Triage | `/workflow triage` | Classify severity, root-cause hypothesis, prioritize, suggest fix |
+| Workflow | Trigger | Status | Description |
+|----------|---------|--------|-------------|
+| **Concept to GDD** | `/workflow gdd` | Available | Brainstorm -> market scan -> draft GDD -> balance review -> approval -> finalize |
+| **Bug Triage** | `/workflow triage` | Available | Parse report -> classify -> analyze root cause -> prioritize -> action plan |
+| Launch Checklist | `/workflow launch` | Coming Soon | Pre-launch validation across store, marketing, QA, legal |
+| Devlog Publishing | `/workflow devlog` | Coming Soon | Draft, review, format, cross-post devlogs |
+| Release Pipeline | `/workflow release` | Coming Soon | Version bump, changelog, build, test, deploy, announce |
+| Market Analysis | `/workflow marketanalysis` | Coming Soon | Deep competitor research, pricing, positioning |
 
 ---
 
@@ -115,20 +153,21 @@ indie-gamedev-kit/
 ├── skills/
 │   ├── game-design/        # GDD, level design, balance, UX, quests
 │   ├── programming/        # Architecture, code review, AI, shaders, builds
-│   ├── art-visual/         # Art direction, asset pipeline, animation, VFX
+│   ├── art-visual/         # Animation planning (more coming)
 │   ├── audio-sound/        # Sound design, music briefs, middleware
-│   ├── narrative/          # Story, dialogue, worldbuilding, loc prep
-│   ├── qa-testing/         # Test generation, bug triage, playtests, perf
-│   ├── marketing/          # Store pages, devlogs, trailers, social, ads
-│   ├── business/           # Market research, monetization, legal, pitches
-│   ├── project-mgmt/       # Sprints, progress reports, releases, standups
-│   ├── analytics/          # Analytics setup, retention, A/B testing, live ops
-│   ├── infrastructure/     # Backend, cloud services, security
-│   └── localization/       # Localization management, accessibility
-├── workflows/              # Lobster workflow files
-├── hooks/                  # Event-driven automation
-├── cron/                   # Scheduled background jobs
+│   ├── narrative/          # Story, dialogue, worldbuilding
+│   ├── qa-testing/         # Test generation, bug triage
+│   ├── marketing/          # Store pages, devlogs (more coming)
+│   ├── business/           # Market research (more coming)
+│   ├── project-mgmt/       # Sprint planning (more coming)
+│   ├── analytics/          # Coming in Phase 4
+│   ├── infrastructure/     # Coming in Phase 4
+│   └── localization/       # Coming in Phase 4
+├── workflows/              # Lobster workflow files (2 available)
+├── hooks/                  # Event-driven automation (coming Phase 4)
+├── cron/                   # Scheduled background jobs (coming Phase 4)
 ├── openclaw.plugin.json    # Plugin manifest
+├── CONTRIBUTING.md         # Skill template and contribution guide
 └── README.md
 ```
 
@@ -144,25 +183,25 @@ Players sort enchanted books by color, theme, and magical properties.
 Inspired by A Little to the Left and Unpacking.
 ```
 
-### Research Market for Your Concept
+### Design NPC AI
 
 ```
-/market Vampire Survivors-like but with tower defense elements.
-Set in a sci-fi space station.
+/npcai I need a patrol-chase-attack AI for guards in my stealth game.
+They should have sight cones, hearing, and alert levels.
 ```
 
-### Optimize Your Steam Store Page
+### Run Concept-to-GDD Workflow
 
 ```
-/storepage My game is Chrono Slash, a time-manipulation action platformer
-where every death creates a ghost ally. Speedrun-friendly with leaderboards.
+/workflow gdd A survival crafting game on a sentient planet
+that reshapes terrain based on player actions.
 ```
 
-### Draft a Development Update
+### Triage a Bug
 
 ```
-/devlog This week: added boss fight, optimized rendering for Steam Deck,
-redesigned UI tooltips. Next week: gamepad support and achievements.
+/bugtriage Player falls through floor on Level 3 when dash-jumping
+near edges. Happened 3 times. Windows build, Steam Deck also affected.
 ```
 
 ---
@@ -171,18 +210,16 @@ redesigned UI tooltips. Next week: gamepad support and achievements.
 
 | Version | Phase | Content |
 |---------|-------|---------|
-| **v0.1.0** | Phase 1: Core Foundation | 7 priority skills, plugin manifest, project structure |
-| v0.2.0 | Phase 2: Production Support | +16 skills, 2 workflows (concept-to-gdd, bug-triage) |
-| v0.3.0 | Phase 3: Launch Preparation | +15 skills, 2 workflows (launch-checklist, devlog-publish) |
-| v0.4.0 | Phase 4: Post-Launch & Polish | +13 skills, 2 workflows, 3 hooks, 5 cron jobs, ClawHub publish |
+| v0.1.0 | Phase 1: Core Foundation | 7 priority skills, plugin manifest |
+| **v0.2.0** | **Phase 2: Production Support** | **+16 skills, 2 workflows, CONTRIBUTING.md** |
+| v0.3.0 | Phase 3: Launch Preparation | +15 skills, 2 workflows |
+| v0.4.0 | Phase 4: Post-Launch & Polish | +13 skills, 2 workflows, 3 hooks, 5 cron jobs |
 
 ---
 
 ## Contributing
 
-1. **New Skills** — Create a `SKILL.md` following the format in existing skills
-2. **Workflows** — Propose Lobster workflow files for common gamedev pipelines
-3. **Documentation** — Improve guides, add examples, fix typos
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the skill template format, Lobster workflow conventions, and submission guidelines.
 
 ---
 
