@@ -12,8 +12,8 @@
 - **Description:** 13 remaining skills + 2 final workflows + 3 hooks + 5 cron jobs + README completion + ClawHub publishing prep. Brings kit to full 51-skill coverage.
 - **Priority:** P2
 - **Effort:** 6h
-- **Implementation status:** pending
-- **Review status:** pending
+- **Implementation status:** DONE
+- **Review status:** DONE
 
 ## Key Insights
 

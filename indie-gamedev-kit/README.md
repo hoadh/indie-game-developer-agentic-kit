@@ -2,7 +2,7 @@
 
 Complete AI-powered toolkit for indie game development — 51 skills, 6 workflows, 3 hooks, 5 cron jobs.
 
-![Version](https://img.shields.io/badge/version-0.3.0-blue)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
 ![Skills](https://img.shields.io/badge/skills-51-green)
 ![License](https://img.shields.io/badge/license-MIT-orange)
 
@@ -18,7 +18,7 @@ claw config set GAMEDEV_PHASE "preproduction"
 
 ---
 
-## Available Skills (38 of 51)
+## All Skills (51)
 
 ### Game Design (5)
 
@@ -30,7 +30,7 @@ claw config set GAMEDEV_PHASE "preproduction"
 | `gamedev-ux-architect` | `/gameux` | UI/UX wireframes, HUD layouts, user flows |
 | `gamedev-quest-designer` | `/quest` | Quest structures, branching trees, reward tables |
 
-### Programming (5)
+### Programming (6)
 
 | Skill | Command | Description |
 |-------|---------|-------------|
@@ -39,6 +39,7 @@ claw config set GAMEDEV_PHASE "preproduction"
 | `gamedev-ai-behavior` | `/npcai` | NPC AI — behavior trees, FSMs, pathfinding |
 | `gamedev-shader-helper` | `/shader` | Shader code — GLSL, HLSL, visual effects |
 | `gamedev-build-pipeline` | `/buildpipe` | CI/CD for game builds, GitHub Actions |
+| `gamedev-platform-guide` | `/platform` | Platform integration — Steamworks, console SDKs, certification |
 
 ### Narrative (4)
 
@@ -87,7 +88,7 @@ claw config set GAMEDEV_PHASE "preproduction"
 | `gamedev-ad-writer` | `/adcopy` | Ad copy for Facebook, Google, TikTok — A/B variants |
 | `gamedev-community-mod` | `/community` | Discord setup, events, moderation guidelines |
 
-### Business (5)
+### Business (6)
 
 | Skill | Command | Description |
 |-------|---------|-------------|
@@ -96,33 +97,74 @@ claw config set GAMEDEV_PHASE "preproduction"
 | `gamedev-business-plan` | `/bizplan` | Financial projections, costs, revenue forecasts |
 | `gamedev-legal-templates` | `/legal` | EULA, ToS, privacy policy templates |
 | `gamedev-pitch-writer` | `/pitch` | Publisher pitch decks, elevator pitches, grants |
+| `gamedev-progress-reporter` | `/progress` | Progress reports, milestone tracking, burndown |
 
-### Project Management (1)
+### Project Management (3)
 
 | Skill | Command | Description |
 |-------|---------|-------------|
 | `gamedev-sprint-planner` | `/sprint` | Sprint planning, task breakdown, milestones |
+| `gamedev-release-manager` | `/release` | Versioning, changelogs, release notes, submissions |
+| `gamedev-meeting-notes` | `/standup` | Standup notes, retro templates, decision logs |
 
-### Coming Soon (13 More Skills)
+### Analytics (4)
 
-**Programming:** `gamedev-platform-guide` `/platform`
-**Project Mgmt:** `gamedev-progress-reporter` `/progress` | `gamedev-release-manager` `/release` | `gamedev-meeting-notes` `/standup`
-**Analytics:** `gamedev-analytics-setup` `/analytics` | `gamedev-retention-analyzer` `/retention` | `gamedev-ab-tester` `/abtest` | `gamedev-liveops-planner` `/liveops`
-**Infrastructure:** `gamedev-backend-architect` `/backend` | `gamedev-cloud-guide` `/cloudsetup` | `gamedev-security-audit` `/secaudit`
-**Localization:** `gamedev-loc-manager` `/localize` | `gamedev-accessibility` `/a11y`
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-analytics-setup` | `/analytics` | Event taxonomy, KPI definitions, dashboard specs |
+| `gamedev-retention-analyzer` | `/retention` | D1/D7/D30 retention, churn patterns, re-engagement |
+| `gamedev-ab-tester` | `/abtest` | A/B test design — hypothesis, sample size, results |
+| `gamedev-liveops-planner` | `/liveops` | Live events, seasonal content, server-side config |
+
+### Infrastructure (3)
+
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-backend-architect` | `/backend` | Game backend — servers, DB schema, APIs, matchmaking |
+| `gamedev-cloud-guide` | `/cloudsetup` | Cloud services — Firebase, PlayFab, Supabase, Nakama |
+| `gamedev-security-audit` | `/secaudit` | Security audit — anti-cheat, validation, encryption |
+
+### Localization (2)
+
+| Skill | Command | Description |
+|-------|---------|-------------|
+| `gamedev-loc-manager` | `/localize` | Localization workflow — string extraction, QA |
+| `gamedev-accessibility` | `/a11y` | Accessibility — colorblind, subtitles, input remapping |
 
 ---
 
-## Workflows
+## Workflows (6)
 
-| Workflow | Trigger | Status | Description |
-|----------|---------|--------|-------------|
-| **Concept to GDD** | `/workflow gdd` | Available | Brainstorm -> market scan -> draft GDD -> balance review -> approval -> finalize |
-| **Bug Triage** | `/workflow triage` | Available | Parse report -> classify -> analyze -> prioritize -> action plan |
-| **Launch Checklist** | `/workflow launch` | Available | Store -> QA -> legal -> marketing readiness -> approval -> execute |
-| **Devlog Publishing** | `/workflow devlog` | Available | Collect changes -> draft -> review -> format per platform -> distribute |
-| Release Pipeline | `/workflow release` | Coming Soon | Version bump, changelog, build, test, deploy, announce |
-| Market Analysis | `/workflow marketanalysis` | Coming Soon | Deep competitor research, pricing, positioning |
+| Workflow | Trigger | Description |
+|----------|---------|-------------|
+| **Concept to GDD** | `/workflow gdd` | Brainstorm -> market scan -> draft GDD -> balance review -> approval -> finalize |
+| **Bug Triage** | `/workflow triage` | Parse report -> classify -> analyze -> prioritize -> action plan |
+| **Launch Checklist** | `/workflow launch` | Store -> QA -> legal -> marketing readiness -> approval -> execute |
+| **Devlog Publishing** | `/workflow devlog` | Collect changes -> draft -> review -> format per platform -> distribute |
+| **Release Pipeline** | `/workflow release` | Version bump -> changelog -> build verify -> test gate -> approval -> deploy -> announce |
+| **Market Analysis** | `/workflow marketanalysis` | Genre scan -> competitor deep-dive -> pricing -> audience -> report |
+
+---
+
+## Hooks (3)
+
+| Hook | Event | Description |
+|------|-------|-------------|
+| `session-gamedev-context` | `command:new` | Load game project context from memory, inject into system prompt |
+| `build-notifier` | `agent:bootstrap` | Detect new builds, notify configured channels |
+| `milestone-logger` | `command:stop` | Auto-log session achievements to progress memory |
+
+---
+
+## Cron Jobs (5)
+
+| Job | Schedule | Description |
+|-----|----------|-------------|
+| `competitor-monitor` | Daily 9 AM | Scan competitor news, updates, market moves |
+| `weekly-progress-digest` | Monday 10 AM | Compile weekly progress and milestone status |
+| `social-media-reminder` | Daily 2 PM | Content calendar check and posting reminders |
+| `wishlist-tracker` | Friday 6 PM | Steam wishlist trend tracking and analysis |
+| `crash-monitor` | Every 6 hours | Monitor crash rates, alert on spikes above baseline |
 
 ---
 
@@ -133,7 +175,7 @@ claw config set GAMEDEV_PHASE "preproduction"
 Skills auto-load based on `GAMEDEV_PHASE` env var:
 
 | Phase | Skills Available |
-|-------|----------------|
+|-------|-----------------|
 | `preproduction` | Design, planning, prototyping, market research |
 | `production` | Development, asset creation, testing, devlogs |
 | `launch` | Store optimization, marketing, community, launch checklists |
@@ -144,6 +186,30 @@ claw config set GAMEDEV_PHASE "production"
 # Use "all" to access every skill regardless of phase
 ```
 
+### Project Memory
+
+Store your project config in memory for hooks and cron jobs:
+
+```bash
+claw memory set gamedev:project:current '{
+  "name": "My Game",
+  "engine": "Godot",
+  "genre": "roguelike",
+  "phase": "production",
+  "platforms": ["Steam", "itch.io"],
+  "competitors": ["Hades", "Dead Cells", "Slay the Spire"]
+}'
+```
+
+### Cron Setup
+
+Copy cron configs to your OpenClaw cron directory:
+
+```bash
+cp indie-gamedev-kit/cron/*.json ~/.openclaw/cron/
+# Edit configs to set your timezone and alert channel
+```
+
 ---
 
 ## Project Structure
@@ -152,20 +218,23 @@ claw config set GAMEDEV_PHASE "production"
 indie-gamedev-kit/
 ├── skills/
 │   ├── game-design/        # 5 skills: GDD, levels, balance, UX, quests
-│   ├── programming/        # 5 skills: architecture, review, AI, shaders, CI/CD
+│   ├── programming/        # 6 skills: architecture, review, AI, shaders, CI/CD, platform
 │   ├── art-visual/         # 4 skills: animation, art direction, assets, VFX
 │   ├── audio-sound/        # 3 skills: SFX, music briefs, middleware
 │   ├── narrative/          # 4 skills: story, dialogue, worldbuilding, loc prep
 │   ├── qa-testing/         # 4 skills: tests, bug triage, perf, playtests
 │   ├── marketing/          # 7 skills: store, devlogs, trailers, social, ads
-│   ├── business/           # 5 skills: market, monetization, legal, pitches
-│   ├── project-mgmt/       # 1 skill (3 more coming)
-│   ├── analytics/          # Coming in Phase 4
-│   ├── infrastructure/     # Coming in Phase 4
-│   └── localization/       # Coming in Phase 4
-├── workflows/              # 4 Lobster workflows (2 more coming)
-├── hooks/                  # Coming in Phase 4
-├── cron/                   # Coming in Phase 4
+│   ├── business/           # 6 skills: market, monetization, legal, pitches, progress
+│   ├── project-mgmt/       # 3 skills: sprints, releases, meetings
+│   ├── analytics/          # 4 skills: analytics, retention, A/B, live ops
+│   ├── infrastructure/     # 3 skills: backend, cloud, security
+│   └── localization/       # 2 skills: loc management, accessibility
+├── workflows/              # 6 Lobster workflows
+├── hooks/                  # 3 event hooks (HOOK.md + handler.js)
+│   ├── session-gamedev-context/
+│   ├── build-notifier/
+│   └── milestone-logger/
+├── cron/                   # 5 scheduled job configs
 ├── openclaw.plugin.json
 ├── CONTRIBUTING.md
 └── README.md
@@ -192,10 +261,22 @@ with time-rewind mechanics. Target: Steam Next Fest.
 Should we add cosmetic DLC or expansion packs?
 ```
 
-### Prepare for Localization
+### Set Up Analytics
 ```
-/locprep Audit our RPG dialogue system for localization readiness.
-We plan to launch in EN, FR, DE, JP, ZH.
+/analytics Design event taxonomy for our mobile puzzle game.
+Track: level completion, IAP, session length, tutorial funnel.
+```
+
+### Run Security Audit
+```
+/secaudit Audit our multiplayer card game. Server-authoritative
+with client prediction. Using PlayFab for backend.
+```
+
+### Plan a Live Event
+```
+/liveops Design a 2-week Halloween event for our roguelike.
+Include: themed rewards, limited-time shop, daily challenges.
 ```
 
 ---
@@ -206,8 +287,8 @@ We plan to launch in EN, FR, DE, JP, ZH.
 |---------|-------|---------|
 | v0.1.0 | Phase 1: Core Foundation | 7 priority skills, plugin manifest |
 | v0.2.0 | Phase 2: Production Support | +16 skills, 2 workflows |
-| **v0.3.0** | **Phase 3: Launch Preparation** | **+15 skills, 2 workflows** |
-| v0.4.0 | Phase 4: Post-Launch & Polish | +13 skills, 2 workflows, 3 hooks, 5 cron jobs |
+| v0.3.0 | Phase 3: Launch Preparation | +15 skills, 2 workflows |
+| **v1.0.0** | **Phase 4: Post-Launch & Polish** | **+13 skills, 2 workflows, 3 hooks, 5 cron jobs** |
 
 ---
 

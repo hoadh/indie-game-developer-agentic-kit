@@ -1,0 +1,11 @@
+{
+  "name": "crash-monitor",
+  "description": "Monitor crash rates every 6 hours, alert on spikes above baseline",
+  "schedule": "0 */6 * * *",
+  "timezone": "{{config.gamedev.timezone}}",
+  "session": "isolated",
+  "delivery": "announce",
+  "channel": "{{config.gamedev.alertChannel}}",
+  "prompt": "Check crash monitoring for {{memory.gamedev.project.name}}. Read crash data from {{config.gamedev.crashTracker}} (Sentry, Crashlytics, BugSplat, or custom endpoint). Compare current crash rate against baseline in {{memory.gamedev.qa.crashBaseline}}. If crash rate exceeds 2x baseline: ALERT with top 3 crash signatures, affected versions, and platform breakdown. If rate is normal: log check silently (no announcement). Always update baseline rolling average.",
+  "tools": ["web_fetch"]
+}

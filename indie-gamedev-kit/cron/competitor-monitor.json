@@ -1,0 +1,11 @@
+{
+  "name": "competitor-monitor",
+  "description": "Daily scan for competitor game news, updates, and market moves",
+  "schedule": "0 9 * * *",
+  "timezone": "{{config.gamedev.timezone}}",
+  "session": "isolated",
+  "delivery": "announce",
+  "channel": "{{config.gamedev.alertChannel}}",
+  "prompt": "Search for recent news, updates, and announcements about games similar to {{memory.gamedev.project.competitors}}. Check: new releases in our genre, competitor updates/patches, pricing changes, Steam festival announcements, industry news affecting our niche. Summarize findings with relevance score (high/medium/low) to our game {{memory.gamedev.project.name}}. Only report high and medium relevance items.",
+  "tools": ["web_search", "web_fetch"]
+}

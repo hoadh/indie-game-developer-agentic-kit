@@ -1,0 +1,10 @@
+{
+  "name": "weekly-progress-digest",
+  "description": "Weekly Monday digest of development progress and milestone status",
+  "schedule": "0 10 * * 1",
+  "timezone": "{{config.gamedev.timezone}}",
+  "session": "isolated",
+  "delivery": "announce",
+  "channel": "{{config.gamedev.alertChannel}}",
+  "prompt": "Compile weekly progress digest for {{memory.gamedev.project.name}}. Read from {{memory.gamedev.progress.log}} entries from the past 7 days. Summarize: tasks completed, features shipped, bugs fixed, decisions made. Compare against milestone targets in {{memory.gamedev.project.milestones}}. Flag: items behind schedule, blocked tasks, upcoming deadlines this week. Format as a concise team-friendly digest with emoji status indicators."
+}

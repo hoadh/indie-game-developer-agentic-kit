@@ -1,0 +1,10 @@
+{
+  "name": "social-media-reminder",
+  "description": "Daily content calendar check and posting reminders",
+  "schedule": "0 14 * * *",
+  "timezone": "{{config.gamedev.timezone}}",
+  "session": "isolated",
+  "delivery": "announce",
+  "channel": "{{config.gamedev.alertChannel}}",
+  "prompt": "Check content calendar in {{memory.gamedev.marketing.calendar}} for today's scheduled posts. For each due item: remind about platform (Twitter, Reddit, TikTok, Steam), suggest optimal posting time, check if content/assets are ready. Flag community hashtag days: #ScreenshotSaturday, #WishlistWednesday, #IndieDevHour, #MadeWithUnity/#MadeWithGodot. If no scheduled content today, suggest a low-effort post idea based on recent development progress."
+}

@@ -1,0 +1,11 @@
+{
+  "name": "wishlist-tracker",
+  "description": "Weekly Steam wishlist trend tracking and conversion analysis",
+  "schedule": "0 18 * * 5",
+  "timezone": "{{config.gamedev.timezone}}",
+  "session": "isolated",
+  "delivery": "announce",
+  "channel": "{{config.gamedev.alertChannel}}",
+  "prompt": "Track Steam wishlist trends for {{memory.gamedev.project.name}}. Compare current wishlist count against last week's snapshot in {{memory.gamedev.marketing.wishlists}}. Calculate: weekly change (absolute and percentage), daily average adds, projected wishlist count at launch date. Analyze spikes or dips and correlate with marketing activities (posts, events, sales). Store updated snapshot. If wishlist growth is below target, suggest 3 actionable tactics to increase visibility.",
+  "tools": ["web_fetch"]
+}
