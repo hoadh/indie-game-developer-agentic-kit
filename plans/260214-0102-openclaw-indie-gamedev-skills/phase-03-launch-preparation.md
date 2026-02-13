@@ -12,8 +12,8 @@
 - **Description:** 15 skills for marketing, business, art direction, and launch readiness + 2 Lobster workflows
 - **Priority:** P1
 - **Effort:** 8h
-- **Implementation status:** pending
-- **Review status:** pending
+- **Implementation status:** DONE
+- **Review status:** DONE
 
 ## Key Insights
 
@@ -198,25 +198,25 @@ indie-gamedev-kit/
 
 ## Todo
 
-- [ ] Write gamedev-trailer-script SKILL.md
-- [ ] Write gamedev-social-manager SKILL.md
-- [ ] Write gamedev-press-kit SKILL.md
-- [ ] Write gamedev-ad-writer SKILL.md
-- [ ] Write gamedev-community-mod SKILL.md
-- [ ] Write gamedev-monetization SKILL.md
-- [ ] Write gamedev-business-plan SKILL.md
-- [ ] Write gamedev-legal-templates SKILL.md
-- [ ] Write gamedev-pitch-writer SKILL.md
-- [ ] Write gamedev-art-director SKILL.md
-- [ ] Write gamedev-asset-pipeline SKILL.md
-- [ ] Write gamedev-vfx-designer SKILL.md
-- [ ] Write gamedev-perf-checker SKILL.md
-- [ ] Write gamedev-playtest-guide SKILL.md
-- [ ] Write gamedev-loc-prep SKILL.md
-- [ ] Write launch-checklist.lobster workflow
-- [ ] Write devlog-publish.lobster workflow
-- [ ] Update README.md with Phase 3 skills
-- [ ] Validate all 15 SKILL.md files
+- [x] Write gamedev-trailer-script SKILL.md
+- [x] Write gamedev-social-manager SKILL.md
+- [x] Write gamedev-press-kit SKILL.md
+- [x] Write gamedev-ad-writer SKILL.md
+- [x] Write gamedev-community-mod SKILL.md
+- [x] Write gamedev-monetization SKILL.md
+- [x] Write gamedev-business-plan SKILL.md
+- [x] Write gamedev-legal-templates SKILL.md
+- [x] Write gamedev-pitch-writer SKILL.md
+- [x] Write gamedev-art-director SKILL.md
+- [x] Write gamedev-asset-pipeline SKILL.md
+- [x] Write gamedev-vfx-designer SKILL.md
+- [x] Write gamedev-perf-checker SKILL.md
+- [x] Write gamedev-playtest-guide SKILL.md
+- [x] Write gamedev-loc-prep SKILL.md
+- [x] Write launch-checklist.lobster workflow
+- [x] Write devlog-publish.lobster workflow
+- [x] Update README.md with Phase 3 skills
+- [x] Validate all 15 SKILL.md files
 - [ ] Test both workflows end-to-end
 
 ## Success Criteria
