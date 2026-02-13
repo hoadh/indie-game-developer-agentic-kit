@@ -327,34 +327,34 @@ export default handler;
 
 ## Todo
 
-- [ ] Write gamedev-analytics-setup SKILL.md
-- [ ] Write gamedev-retention-analyzer SKILL.md
-- [ ] Write gamedev-ab-tester SKILL.md
-- [ ] Write gamedev-liveops-planner SKILL.md
-- [ ] Write gamedev-backend-architect SKILL.md
-- [ ] Write gamedev-cloud-guide SKILL.md
-- [ ] Write gamedev-security-audit SKILL.md
-- [ ] Write gamedev-loc-manager SKILL.md
-- [ ] Write gamedev-accessibility SKILL.md
-- [ ] Write gamedev-release-manager SKILL.md
-- [ ] Write gamedev-meeting-notes SKILL.md
-- [ ] Write gamedev-platform-guide SKILL.md
-- [ ] Write gamedev-progress-reporter SKILL.md
-- [ ] Write release-pipeline.lobster workflow
-- [ ] Write market-analysis.lobster workflow
-- [ ] Write session-gamedev-context hook (HOOK.md + handler.ts)
-- [ ] Write build-notifier hook (HOOK.md + handler.ts)
-- [ ] Write milestone-logger hook (HOOK.md + handler.ts)
-- [ ] Write competitor-monitor.json cron
-- [ ] Write weekly-progress-digest.json cron
-- [ ] Write social-media-reminder.json cron
-- [ ] Write wishlist-tracker.json cron
-- [ ] Write crash-monitor.json cron
-- [ ] Update openclaw.plugin.json with hooks
-- [ ] Complete README.md
-- [ ] Validate all 51 SKILL.md files
-- [ ] Dry-run ClawHub publish
-- [ ] Create bulk publish script
+- [x] Write gamedev-analytics-setup SKILL.md
+- [x] Write gamedev-retention-analyzer SKILL.md
+- [x] Write gamedev-ab-tester SKILL.md
+- [x] Write gamedev-liveops-planner SKILL.md
+- [x] Write gamedev-backend-architect SKILL.md
+- [x] Write gamedev-cloud-guide SKILL.md
+- [x] Write gamedev-security-audit SKILL.md
+- [x] Write gamedev-loc-manager SKILL.md
+- [x] Write gamedev-accessibility SKILL.md
+- [x] Write gamedev-release-manager SKILL.md
+- [x] Write gamedev-meeting-notes SKILL.md
+- [x] Write gamedev-platform-guide SKILL.md
+- [x] Write gamedev-progress-reporter SKILL.md
+- [x] Write release-pipeline.lobster workflow
+- [x] Write market-analysis.lobster workflow
+- [x] Write session-gamedev-context hook (HOOK.md + handler.ts)
+- [x] Write build-notifier hook (HOOK.md + handler.ts)
+- [x] Write milestone-logger hook (HOOK.md + handler.ts)
+- [x] Write competitor-monitor.json cron
+- [x] Write weekly-progress-digest.json cron
+- [x] Write social-media-reminder.json cron
+- [x] Write wishlist-tracker.json cron
+- [x] Write crash-monitor.json cron
+- [x] Update openclaw.plugin.json with hooks
+- [x] Complete README.md
+- [x] Validate all 51 SKILL.md files
+- [x] Dry-run ClawHub publish
+- [x] Create bulk publish script
 
 ## Success Criteria
 
