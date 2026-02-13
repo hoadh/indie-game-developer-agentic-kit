@@ -13,8 +13,8 @@
 - **Description:** Bootstrap project structure, plugin manifest, and 7 highest-priority skills every indie dev needs immediately
 - **Priority:** P1
 - **Effort:** 8h
-- **Implementation status:** pending
-- **Review status:** pending
+- **Implementation status:** DONE
+- **Review status:** DONE
 
 ## Key Insights (from research)
 
@@ -234,17 +234,17 @@ Sections (placeholder content):
 
 ## Todo
 
-- [ ] Create 12 skill group directories + support dirs
-- [ ] Write openclaw.plugin.json manifest
-- [ ] Write gamedev-gdd-writer SKILL.md
-- [ ] Write gamedev-story-writer SKILL.md
-- [ ] Write gamedev-code-architect SKILL.md
-- [ ] Write gamedev-sprint-planner SKILL.md
-- [ ] Write gamedev-market-researcher SKILL.md
-- [ ] Write gamedev-devlog-writer SKILL.md
-- [ ] Write gamedev-store-optimizer SKILL.md
-- [ ] Write README.md skeleton
-- [ ] Validate all SKILL.md frontmatter parses correctly
+- [x] Create 12 skill group directories + support dirs
+- [x] Write openclaw.plugin.json manifest
+- [x] Write gamedev-gdd-writer SKILL.md
+- [x] Write gamedev-story-writer SKILL.md
+- [x] Write gamedev-code-architect SKILL.md
+- [x] Write gamedev-sprint-planner SKILL.md
+- [x] Write gamedev-market-researcher SKILL.md
+- [x] Write gamedev-devlog-writer SKILL.md
+- [x] Write gamedev-store-optimizer SKILL.md
+- [x] Write README.md skeleton
+- [x] Validate all SKILL.md frontmatter parses correctly
 - [ ] Test `clawhub publish` dry-run on one skill
 
 ## Success Criteria

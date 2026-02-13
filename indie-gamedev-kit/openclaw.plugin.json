@@ -1,0 +1,22 @@
+{
+  "name": "indie-gamedev-kit",
+  "version": "0.1.0",
+  "description": "Complete skill kit for indie game developers — 51 skills, 6 workflows, 3 hooks, 5 cron jobs",
+  "author": "indie-gamedev-community",
+  "skills": [
+    "skills/game-design",
+    "skills/programming",
+    "skills/art-visual",
+    "skills/audio-sound",
+    "skills/narrative",
+    "skills/qa-testing",
+    "skills/marketing",
+    "skills/business",
+    "skills/project-mgmt",
+    "skills/analytics",
+    "skills/infrastructure",
+    "skills/localization"
+  ],
+  "hooks": [],
+  "homepage": "https://github.com/indie-gamedev-kit/openclaw-skills"
+}

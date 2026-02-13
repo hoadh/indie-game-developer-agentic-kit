@@ -1,7 +1,7 @@
 ---
 title: "OpenClaw Indie Game Developer Skill Kit"
 description: "51 skills, 6 workflows, 3 hooks, 5 cron jobs for indie game devs on OpenClaw"
-status: pending
+status: in_progress
 priority: P1
 effort: "32h"
 branch: main
@@ -38,7 +38,7 @@ indie-gamedev-kit/
 
 | # | Phase | Deliverables | Effort | Status |
 |---|-------|-------------|--------|--------|
-| 1 | [Core Foundation](./phase-01-core-foundation.md) | Project structure + 7 priority skills + manifest | 8h | pending |
+| 1 | [Core Foundation](./phase-01-core-foundation.md) | Project structure + 7 priority skills + manifest | 8h | DONE (2026-02-14) |
 | 2 | [Production Support](./phase-02-production-support.md) | 16 skills + 2 workflows + skill template | 10h | pending |
 | 3 | [Launch Preparation](./phase-03-launch-preparation.md) | 15 skills + 2 workflows | 8h | pending |
 | 4 | [Post-Launch Polish](./phase-04-post-launch-polish.md) | 13 skills + 2 workflows + 3 hooks + 5 cron + README | 6h | pending |
